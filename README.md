@@ -6,6 +6,8 @@
 [![Go 1.22+](https://img.shields.io/badge/Go-1.22%2B-00ADD8?logo=go&logoColor=white)](.github/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-00b7c7.svg)](LICENSE)
 
+![Agent the Hard Way architecture: Core chat, Tools and safety gates, Context and skills, Subagents and post-training bridge](docs/assets/harness-architecture.svg)
+
 > 跟着 [Leihb/learn-agent-the-hard-way](https://github.com/Leihb/learn-agent-the-hard-way)（中文电子书《从 60 行 Go 代码开始，亲手写出一个 agent》），**不复制粘贴、每一章的代码都自己敲**——从最小 API 调用开始，逐步理解 agent harness 的核心机制。
 
 `agent = LLM + tool use`。这个仓库不是一个包装好的 agent 产品，而是一条可追踪的学习路径：从裸 HTTP 请求、工具循环，逐步走到权限、上下文压缩和跨会话记忆。当前已完成 `ex01`–`ex20`；每章都是独立 Go module，并由 CI 逐章执行 `go test`、`go vet` 和 `go build`。后五章把 harness 继续扩展到 skill 与 subagent：先做最小加载器，再做按需触发、skill 写保护、任务委派与有限并发 fan-out。
