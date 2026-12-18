@@ -6,6 +6,8 @@
 [![Go 1.22+](https://img.shields.io/badge/Go-1.22%2B-00ADD8?logo=go&logoColor=white)](.github/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-00b7c7.svg)](LICENSE)
 
+![Agent the Hard Way architecture: Core chat, Tools and safety gates, Context and skills, Subagents and post-training bridge](docs/assets/harness-architecture.svg)
+
 > Hand-written Go implementations following [Leihb/learn-agent-the-hard-way](https://github.com/Leihb/learn-agent-the-hard-way), building every chapter from scratch—from a single raw HTTP call to a production-style agent harness.
 
 `agent = LLM + tool use`. Rather than a packaged product, this repository is a step-by-step engineering progression showing how agent capabilities emerge as each mechanism is added. Chapters `ex01`–`ex20` are standalone Go modules verified in CI with `go test`, `go vet`, and `go build`, extending through skill loading, on-demand skill routing, skill write-protection, scoped subagents, and bounded parallel fan-out.
