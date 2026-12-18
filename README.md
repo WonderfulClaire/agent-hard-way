@@ -1,5 +1,7 @@
 # Learn Agent the Hard Way — 我的逐章手写练习
 
+**简体中文** · [English](README_EN.md)
+
 [![Verify exercises](https://github.com/WonderfulClaire/agent-hard-way/actions/workflows/verify.yml/badge.svg)](https://github.com/WonderfulClaire/agent-hard-way/actions/workflows/verify.yml)
 [![Go 1.22+](https://img.shields.io/badge/Go-1.22%2B-00ADD8?logo=go&logoColor=white)](.github/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-00b7c7.svg)](LICENSE)
